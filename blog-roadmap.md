@@ -10,7 +10,7 @@ Format: `- [ ] slug — working title (target query)`
 - [x] psle-science-plants-transport-system — Plant transport system: xylem, phloem and how to answer
 - [x] psle-maths-ratio-tricks — Ratio questions in PSLE Maths: the repeated-identity method
 - [x] psle-science-electricity-circuits — Electrical circuits: open vs closed, series vs parallel, how to explain
-- [ ] psle-maths-fractions-word-problems — Fractions word problems that trip up P6 students
+- [x] psle-maths-fractions-word-problems — Fractions word problems that trip up P6 students
 - [ ] psle-science-forces-friction — Forces and friction: answering "why" questions
 - [ ] how-to-revise-psle-science-in-3-months — How to revise PSLE Science in 3 months
 - [ ] psle-maths-speed-problems — Speed, distance and time problems explained
