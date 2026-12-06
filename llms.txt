@@ -76,3 +76,4 @@ Last updated: November 2026
 - PSLE Maths Average explained: https://mathsciencedojo.com/psle-maths-average.html — average, total and number of items, combining groups, changing averages, a tricky three-average question, common mistakes.
 - PSLE Science Environment explained: https://mathsciencedojo.com/psle-science-environment.html — food chains and food webs, predator and prey, adaptations, human impact, a tricky snakes-disappear question, common mistakes.
 - PSLE Maths Angles explained: https://mathsciencedojo.com/psle-maths-angles.html — angles on a line and at a point, triangles, parallelogram, rhombus and trapezium, worked examples, a tricky square-and-triangle question, common misconceptions.
+- PSLE Science Cells explained: https://mathsciencedojo.com/psle-science-cells.html — plant vs animal cell parts, what each part does, cell wall vs cell membrane, which cells have chloroplasts, a tricky leaf-and-root cell question, common mistakes.
