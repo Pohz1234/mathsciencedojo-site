@@ -4,7 +4,7 @@ Runs every Monday and Thursday. Each run publishes ONE new post to mathsciencedo
 
 ## Steps
 1. `git pull`. Read `blog.html` to see published posts. Pick the first unchecked topic in `blog-roadmap.md` (skip any whose slug already exists in `/blog/`).
-2. Copy `blog/_template.html` to `blog/<slug>.html` and fill every placeholder. Keep the exact page chrome (nav, footer, WhatsApp float, `/style.css?v=9`, `/main.js?v=5`).
+2. Copy `blog/_template.html` to `blog/<slug>.html` and fill every placeholder. Keep the exact page chrome (nav, footer, WhatsApp float, `/style.css?v=9`, `/main.js?v=5`, `/pixel.js`).
 3. Content rules:
    - 600–900 words. Header text states the point (specific headers), then the story/explanation. Answer the parent's search question in the first two sentences.
    - Voice: Mr Yeo, practical, plain English, Singapore context, no hype, no invented statistics, no invented student names or results. Only use results already on the site (see `programmes.html`).
