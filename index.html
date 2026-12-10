@@ -449,14 +449,16 @@
       if(!name){msg.textContent='Please enter your name.';return;}
       if(!/^[3689][0-9]{7}$/.test(phone)){msg.textContent='Please enter a valid 8-digit Singapore number.';return;}
       btn.disabled=true; msg.textContent='Sending...';
+      var eid='lead-'+Date.now()+'-'+Math.random().toString(36).slice(2,10);
+      function ck(n){var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?decodeURIComponent(m[1]):'';}
       fetch('https://mathsciencedojo.app.n8n.cloud/webhook/msd-free-notes',{
         method:'POST',
-        body:new URLSearchParams({name:name,phone:'+65'+phone,source:'website-free-notes'})
+        body:new URLSearchParams({name:name,phone:'+65'+phone,source:'website-free-notes',event_id:eid,fbp:ck('_fbp'),fbc:ck('_fbc')})
       }).then(function(r){
         if(!r.ok) throw new Error('bad');
         msg.textContent='Thank you! Tap below and send the pre-filled message to receive your notes on WhatsApp.';
         wa.hidden=false; btn.hidden=true;
-        if(window.fbq) fbq('track','Lead');
+        if(window.fbq) fbq('track','Lead',{},{eventID:eid});
       }).catch(function(){
         msg.textContent='Something went wrong. Please tap below to message us on WhatsApp instead.';
         wa.hidden=false; btn.disabled=false;
