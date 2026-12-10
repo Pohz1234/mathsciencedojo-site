@@ -12,7 +12,7 @@ Format: `- [ ] slug — working title (target query)`
 - [x] psle-science-electricity-circuits — Electrical circuits: open vs closed, series vs parallel, how to explain
 - [x] psle-maths-fractions-word-problems — Fractions word problems that trip up P6 students
 - [x] psle-science-forces-friction — Forces and friction: answering "why" questions
-- [ ] how-to-revise-psle-science-in-3-months — How to revise PSLE Science in 3 months
+- [x] how-to-revise-psle-science-in-3-months — How to revise PSLE Science in 3 months
 - [ ] psle-maths-speed-problems — Speed, distance and time problems explained
 - [ ] psle-science-light-and-shadows — Light and shadows: what examiners want to see
 - [ ] psle-maths-percentage-questions — Percentage questions: gst, discount and successive change
