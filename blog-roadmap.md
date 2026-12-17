@@ -15,7 +15,7 @@ Format: `- [ ] slug — working title (target query)`
 - [x] how-to-revise-psle-science-in-3-months — How to revise PSLE Science in 3 months
 - [ ] psle-maths-speed-problems — Speed, distance and time problems explained (ON HOLD, skip: Speed appears to be out of the PSLE Maths syllabus from 2026; owner to confirm)
 - [x] psle-science-light-and-shadows — Light and shadows: what examiners want to see
-- [ ] psle-maths-percentage-questions — Percentage questions: gst, discount and successive change
+- [x] psle-maths-percentage-questions — Percentage questions: gst, discount and successive change
 - [ ] p5-to-p6-science-gap — Why P6 Science feels harder than P5 and how to bridge it
 - [ ] psle-science-cycles-life-cycles — Life cycles of insects, frogs and plants: the comparison table trick
 - [ ] psle-maths-heuristics-overview — Heuristics in PSLE Maths: which one to use when
