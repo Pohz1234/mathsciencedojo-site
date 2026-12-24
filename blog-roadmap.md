@@ -17,7 +17,7 @@ Format: `- [ ] slug — working title (target query)`
 - [x] psle-science-light-and-shadows — Light and shadows: what examiners want to see
 - [x] psle-maths-percentage-questions — Percentage questions: gst, discount and successive change
 - [x] p5-to-p6-science-gap — Why P6 Science feels harder than P5 and how to bridge it
-- [ ] psle-science-cycles-life-cycles — Life cycles of insects, frogs and plants: the comparison table trick
+- [x] psle-science-cycles-life-cycles — Life cycles of insects, frogs and plants: the comparison table trick
 - [ ] psle-maths-heuristics-overview — Heuristics in PSLE Maths: which one to use when
 - [ ] how-to-choose-a-psle-tutor — How to choose a PSLE tutor: 6 questions to ask
 - [ ] psle-science-experiment-questions — Fair test and experiment questions: changed, measured, kept the same
