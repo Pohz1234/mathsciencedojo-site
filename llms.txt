@@ -61,7 +61,7 @@ Last updated: November 2026
 - Ratio Questions in PSLE Maths: The Repeated-Identity Method: https://mathsciencedojo.com/blog/psle-maths-ratio-tricks.html — the repeated-identity method for ratio questions: make the shared quantity equal in both ratios, with a worked marbles example.
 - psle-maths-fractions topic page: https://mathsciencedojo.com/psle-maths-fractions.html
 - psle-maths-percentage topic page: https://mathsciencedojo.com/psle-maths-percentage.html
-- psle-maths-speed topic page: https://mathsciencedojo.com/psle-maths-speed.html
+- psle-maths-speed topic page (speed formulas, unit conversions, average speed, meeting and catching-up questions): https://mathsciencedojo.com/psle-maths-speed.html
 - psle-science-energy topic page: https://mathsciencedojo.com/psle-science-energy.html
 - psle-science-plants topic page: https://mathsciencedojo.com/psle-science-plants.html
 - psle-science-forces topic page: https://mathsciencedojo.com/psle-science-forces.html
